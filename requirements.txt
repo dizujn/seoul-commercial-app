@@ -1,0 +1,9 @@
+# 대시보드 실행
+streamlit>=1.40
+plotly>=5.24        # go.Choroplethmap(MapLibre) 사용
+pandas>=2.0
+numpy>=1.24
+
+# 전처리 노트북(preprocess.ipynb) 실행 시에만 필요
+geopandas>=0.14
+jupyter
